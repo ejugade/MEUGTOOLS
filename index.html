@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEUGTOOLS - Mechanical Engineering Undergraduate Tools</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @font-face {
+            font-family: "Acumin Pro Condensed";
+            src: url("./UTA-ME-client/src/styles/fonts/Acumin-Pro-Condensed.ttf") format("truetype");
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+                'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+                sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background-color: #ffffff;
+            min-height: 100vh;
+        }
+
+        /* Purdue Banner */
+        .purdue-banner {
+            background-color: #000000;
+            padding: 1.5rem 2rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .purdue-banner a {
+            text-decoration: none;
+        }
+
+        .purdue-logo {
+            max-height: 50px;
+            margin-right: 1.5rem;
+        }
+
+        .banner-divider {
+            height: 48px;
+            width: 2px;
+            background-color: #ffffff;
+            margin: 0 2rem;
+        }
+
+        .banner-title {
+            color: #ffffff;
+            font-family: "Acumin Pro Condensed", "Franklin Gothic", sans-serif;
+            font-weight: bold;
+            font-size: 1.75rem;
+        }
+
+        .banner-title:hover {
+            color: #ffffff;
+        }
+
+        /* Page Title */
+        .page-title {
+            background-color: #cfb991;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .page-title h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #000000;
+            margin: 0;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .intro-section {
+            margin-bottom: 3rem;
+        }
+
+        .intro-text {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 2rem;
+        }
+
+        .apps-section h2 {
+            font-size: 1.75rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            color: #000000;
+        }
+
+        /* Applications List */
+        .apps-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .app-item {
+            background: #f9f9f9;
+            padding: 2rem;
+            border-left: 4px solid #cfb991;
+            transition: all 0.3s ease;
+        }
+
+        .app-item:hover {
+            background: #f0f0f0;
+            border-left-color: #C28E0E;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .app-item h3 {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 0.75rem;
+            color: #000000;
+        }
+
+        .app-item p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .app-item a {
+            color: #000000;
+            font-weight: bold;
+            text-decoration: underline;
+            font-size: 1.1rem;
+            transition: color 0.3s ease;
+        }
+
+        .app-item a:hover {
+            color: #C28E0E;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #cfb991;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer p {
+            color: #000000;
+            margin: 0.5rem 0;
+        }
+
+        .footer a {
+            color: #000000;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        .footer a:hover {
+            color: #666;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .purdue-banner {
+                padding: 1rem;
+            }
+
+            .banner-divider {
+                margin: 0 1rem;
+            }
+
+            .banner-title {
+                font-size: 1.25rem;
+            }
+
+            .purdue-logo {
+                max-height: 40px;
+            }
+
+            .page-title h1 {
+                font-size: 1.75rem;
+            }
+
+            .container {
+                padding: 2rem 1rem;
+            }
+
+            .intro-text {
+                font-size: 1.1rem;
+            }
+
+            .app-item {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Purdue Banner -->
+    <div class="purdue-banner">
+        <a href="https://www.purdue.edu" title="Purdue University Homepage">
+            <img src="/purdue_logo.png" alt="Purdue University" class="purdue-logo">
+        </a>
+        <div class="banner-divider"></div>
+        <a href="https://engineering.purdue.edu/ME" class="banner-title">
+            Mechanical Engineering
+        </a>
+    </div>
+
+    <!-- Page Title -->
+    <div class="page-title">
+        <h1>Mechanical Engineering Undergraduate Tools</h1>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="intro-section">
+            <p class="intro-text">
+                Welcome to MEUGTOOLS! This portal provides centralized access to all the essential 
+                applications and tools for Mechanical Engineering undergraduate students at Purdue University.
+            </p>
+            <p class="intro-text">
+                Select the application you need from the options below to get started.
+            </p>
+        </div>
+
+        <div class="apps-section">
+            <h2>Available Applications:</h2>
+            
+            <div class="apps-list">
+                <!-- Study Abroad -->
+                <div class="app-item">
+                    <h3>Study Abroad Course Equivalency</h3>
+                    <p>
+                        Search for approved study abroad courses and submit requests for course equivalencies. 
+                        Find ME courses at international institutions and manage your study abroad applications.
+                    </p>
+                    <a href="http://localhost:5174" target="_blank">Access Study Abroad Application →</a>
+                </div>
+
+                <!-- Undergraduate TA -->
+                <div class="app-item">
+                    <h3>Undergraduate Teaching Assistant Application</h3>
+                    <p>
+                        Apply to become an undergraduate teaching assistant for Mechanical Engineering courses. 
+                        Submit your application and track your TA status.
+                    </p>
+                    <a href="http://localhost:3000" target="_blank">Access UTA Application →</a>
+                </div>
+
+                <!-- Senior Design -->
+                <div class="app-item">
+                    <h3>Senior Design Project Portal</h3>
+                    <p>
+                        Manage senior design projects, teams, and company partnerships. 
+                        Students can browse projects and companies can express interest in sponsorships.
+                    </p>
+                    <a href="http://localhost:5175" target="_blank">Access Senior Design Portal →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p><strong>© 2026 Purdue University | School of Mechanical Engineering</strong></p>
+        <p>For technical support, please contact your academic advisor or the ME IT department.</p>
+        <p><a href="https://engineering.purdue.edu/ME">Visit ME Department Website</a></p>
+    </div>
+</body>
+</html>
